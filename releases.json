@@ -1,0 +1,21 @@
+{
+ "releases": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-24",
+   "notes": [
+    "Sorts your SMS on the phone: personal, one-time codes, bank, bills, recharge, orders and travel, offers, loan offers, notices and spam.",
+    "Clear out a whole sender, a category or everything older than a date, with Undo and a 30-day Trash.",
+    "One-time codes move to Trash after 24 hours, unless you turn that off.",
+    "Learns when you move a message, and can block senders and words.",
+    "Sends and receives SMS with two SIMs, and receives picture messages."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.1.0/SMSOrg.apk",
+     "sha256": "099ba89b3e058ebf2f4f009117f2d83d75c9f7d31dc741dad85b1bd78528d482"
+    }
+   }
+  }
+ ]
+}
