@@ -1,6 +1,22 @@
 {
  "releases": [
   {
+   "version": "0.3.0",
+   "date": "2026-12-25",
+   "notes": [
+    "Swipe down on the home page or a list to sync. A small sign flies down from the top while it runs.",
+    "Anything slow now shows that it is working: sorting, deleting, moving, sending, searching and downloading pictures.",
+    "The first sort shows how far it is.",
+    "The version is shown beside the name."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.3.0/SMSOrg.apk",
+     "sha256": "e299e2f16553644b8efb5f42d29bd2b45817afb9c13ce751263a4e1ec5ac35ce"
+    }
+   }
+  },
+  {
    "version": "0.2.1",
    "date": "2026-12-25",
    "notes": [
