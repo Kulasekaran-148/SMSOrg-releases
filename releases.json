@@ -1,6 +1,22 @@
 {
  "releases": [
   {
+   "version": "0.2.0",
+   "date": "2026-12-25",
+   "notes": [
+    "New look, with a chart of what fills your inbox and quick ways to what can go.",
+    "Spam, offers and loan offers move to Trash after 30 days, once you agree. You can turn it off in Settings.",
+    "Pick your own accent and background under Settings, Colours. The logo and the home screen icon follow.",
+    "Choose Light, Dark or the phone's theme."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.2.0/SMSOrg.apk",
+     "sha256": "6dbfe1ede3fa9b6f93f8c5ea3b09fa857ccd6ef60e1f2d9c641deca9da58d00f"
+    }
+   }
+  },
+  {
    "version": "0.1.0",
    "date": "2026-12-24",
    "notes": [
