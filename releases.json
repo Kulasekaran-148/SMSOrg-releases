@@ -1,6 +1,22 @@
 {
  "releases": [
   {
+   "version": "0.2.1",
+   "date": "2026-12-25",
+   "notes": [
+    "Business chats and picture messages are sorted by what they say, instead of all going to Personal.",
+    "They show the business's name. Real groups are named after the people in them.",
+    "Share tips and trading adverts go to Spam.",
+    "The app no longer waits for sorting or large pictures while you browse."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.2.1/SMSOrg.apk",
+     "sha256": "dd2eea9f5aa72310d1f3554e8696ae28aaef4dfc18ec4886454e7915421edddf"
+    }
+   }
+  },
+  {
    "version": "0.2.0",
    "date": "2026-12-25",
    "notes": [
