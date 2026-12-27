@@ -1,6 +1,23 @@
 {
  "releases": [
   {
+   "version": "0.7.0",
+   "date": "2026-12-27",
+   "notes": [
+    "Coming up, on the home page: bills to pay, trips, appointments and parcels, read from your messages on the phone. Tick them off when done.",
+    "A reminder the day before a bill is due, or on the day. Turn it off in Settings.",
+    "Links in messages can be tapped. Those that look like a scam carry a warning and ask first.",
+    "Monthly summary: what came in, from whom, and how much was cleared.",
+    "Texts your network marks as spam go to Spam."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.7.0/SMSOrg.apk",
+     "sha256": "8dab7c587645d5a0a0429ab3bb377a39f4b52d181b8a1bca61fbf9b1c7589210"
+    }
+   }
+  },
+  {
    "version": "0.6.0",
    "date": "2026-12-27",
    "notes": [
