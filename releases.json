@@ -1,6 +1,23 @@
 {
  "releases": [
   {
+   "version": "0.5.0",
+   "date": "2026-12-27",
+   "notes": [
+    "Sort by date, by message count (most or fewest first) or by name (A to Z or Z to A).",
+    "Swipe a row left to delete it, or right to move it. In Trash, right restores.",
+    "Protect messages or whole senders: no clean-up or delete touches them until you end the protection. A small shield marks them.",
+    "Sort and filter in the search too, also by section.",
+    "After Copy on a code's notification, older phones now confirm it."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.5.0/SMSOrg.apk",
+     "sha256": "46960816f835b535cc033a45d7077ab01efd0de91048fd82427282144026081e"
+    }
+   }
+  },
+  {
    "version": "0.4.0",
    "date": "2026-12-27",
    "notes": [
