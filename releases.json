@@ -1,6 +1,21 @@
 {
  "releases": [
   {
+   "version": "0.6.0",
+   "date": "2026-12-27",
+   "notes": [
+    "Clean-up suggestions on the home page: senders that pile up and old messages, each with one tap to delete, or delete and block.",
+    "Auto-delete for a sender or a section: after a day, a week, a month, 3 months or a year, or never. Find it in the menu of a section or conversation.",
+    "Settings, Rules lists them all, with protected and blocked senders."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.6.0/SMSOrg.apk",
+     "sha256": "9203e0ff6784c3fd015ae1432a4ad8e974905435a3392bc01d1db478060c44ea"
+    }
+   }
+  },
+  {
    "version": "0.5.0",
    "date": "2026-12-27",
    "notes": [
