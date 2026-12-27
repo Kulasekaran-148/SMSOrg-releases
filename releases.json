@@ -1,6 +1,21 @@
 {
  "releases": [
   {
+   "version": "0.4.0",
+   "date": "2026-12-27",
+   "notes": [
+    "Sort any section, and Trash: newest, oldest, most messages or name. Each section remembers its order.",
+    "Filter by read or unread, by age, and by SIM on phones with two. Select all, Delete old and Mark all read then apply only to what is shown.",
+    "Showing a section by sender or by message is now under Sort."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.4.0/SMSOrg.apk",
+     "sha256": "c9f90cf768b422f32207bffe9a42d52bab1b1a3087a4c636c8cf441b63e98058"
+    }
+   }
+  },
+  {
    "version": "0.3.0",
    "date": "2026-12-25",
    "notes": [
