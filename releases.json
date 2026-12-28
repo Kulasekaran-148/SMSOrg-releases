@@ -1,6 +1,20 @@
 {
  "releases": [
   {
+   "version": "0.9.1",
+   "date": "2026-12-28",
+   "notes": [
+    "The update card lists everything that is new, point by point, and scrolls when the list is long.",
+    "The app looks for an update every time you open it or come back to it."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.9.1/SMSOrg.apk",
+     "sha256": "f290713d21474246938d3efc1746da38c485202bc1fad65ae8af6e6263191dad"
+    }
+   }
+  },
+  {
    "version": "0.9.0",
    "date": "2026-12-28",
    "notes": [
