@@ -1,6 +1,19 @@
 {
  "releases": [
   {
+   "version": "0.7.1",
+   "date": "2026-12-28",
+   "notes": [
+    "Updating from the home page now shows how much is downloaded."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.7.1/SMSOrg.apk",
+     "sha256": "431c84738a90fbf653cc3c280af8660c4ba72267d2a7819ec1d5ea41cc955d42"
+    }
+   }
+  },
+  {
    "version": "0.7.0",
    "date": "2026-12-27",
    "notes": [
