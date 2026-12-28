@@ -1,6 +1,20 @@
 {
  "releases": [
   {
+   "version": "0.9.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Choose what swiping left and right does: delete, move, mark read or unread, protect, block or nothing. Find it in Settings, Swipe actions.",
+    "Snow falls on the home page and the logo wears a Santa cap, every year from December 15 to 31. Turn it off in Settings during those days."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.9.0/SMSOrg.apk",
+     "sha256": "805ec31eb483b2156c6499f790f4b009417d6ddf566fed746958934be2f050ad"
+    }
+   }
+  },
+  {
    "version": "0.8.0",
    "date": "2026-12-28",
    "notes": [
