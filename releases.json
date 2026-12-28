@@ -1,6 +1,22 @@
 {
  "releases": [
   {
+   "version": "0.8.0",
+   "date": "2026-12-28",
+   "notes": [
+    "The app comes to life: pages and lists glide in, the chart draws itself, and numbers count up.",
+    "Deleted messages fold away and the rest close up. New and restored ones slide open.",
+    "Ticking messages, sending and the cards on the home page move smoothly too.",
+    "With animations turned off on your phone, everything stays still."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.8.0/SMSOrg.apk",
+     "sha256": "81aac8792bf37bf3da62b8e5edf02846d7282faa0892d346f6858459f46fa8b6"
+    }
+   }
+  },
+  {
    "version": "0.7.1",
    "date": "2026-12-28",
    "notes": [
