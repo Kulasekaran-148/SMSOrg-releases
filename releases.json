@@ -1,6 +1,24 @@
 {
  "releases": [
   {
+   "version": "0.10.0",
+   "date": "2026-12-29",
+   "notes": [
+    "Lock the app with a PIN, a pattern, or your fingerprint or face. Find it in Settings, App lock, and choose to lock at once or some time after you leave.",
+    "While the app is locked, notifications, widgets and the list of recent apps don't show what your messages say.",
+    "Two widgets for the home screen: the latest code with a Copy button, and your next bill with what is unread.",
+    "An evening digest, soon after 8 pm, tells how many offers and spam came and clears them with one tap. Turn it off in Settings.",
+    "Clean-up suggestions now find bank messages older than 3 months, bills that are paid and parcels that have come.",
+    "The buttons on notifications are spaced evenly."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.10.0/SMSOrg.apk",
+     "sha256": "d5294540c211678a7f1a1a9ec4202f640e311966dbe511dad9b2c1980ca64e83"
+    }
+   }
+  },
+  {
    "version": "0.9.1",
    "date": "2026-12-28",
    "notes": [
