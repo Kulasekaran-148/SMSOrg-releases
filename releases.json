@@ -1,6 +1,20 @@
 {
  "releases": [
   {
+   "version": "0.10.1",
+   "date": "2026-12-30",
+   "notes": [
+    "Tap a message in Trash to open and read it, then restore it or delete it for good. A long press selects messages.",
+    "While the app is locked, one-time codes can still be copied from notifications and the widget, but passwords and PINs can't until you unlock."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.10.1/SMSOrg.apk",
+     "sha256": "fbb10dd5d916c207e54f124480820b56e3f4bc25b847484ebba29b054b52863d"
+    }
+   }
+  },
+  {
    "version": "0.10.0",
    "date": "2026-12-29",
    "notes": [
