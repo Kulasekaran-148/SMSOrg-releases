@@ -1,6 +1,21 @@
 {
  "releases": [
   {
+   "version": "0.10.2",
+   "date": "2027-01-02",
+   "notes": [
+    "Clear out opens with something to clear: on \"1 week\", or on \"Any age\" if everything that can go is newer.",
+    "Each age in Clear out shows how many messages it would clear, and ages without any are greyed out.",
+    "The number on the home page that can be cleared leaves out protected messages."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/SMSOrg-releases/releases/download/v0.10.2/SMSOrg.apk",
+     "sha256": "80f475bea3e4962f671ca5035c916344c48c0039c99220b87be9be3a12b80600"
+    }
+   }
+  },
+  {
    "version": "0.10.1",
    "date": "2026-12-30",
    "notes": [
